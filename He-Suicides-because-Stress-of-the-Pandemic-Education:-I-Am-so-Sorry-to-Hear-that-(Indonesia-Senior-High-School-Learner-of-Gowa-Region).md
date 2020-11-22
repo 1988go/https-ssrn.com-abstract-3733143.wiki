@@ -1,0 +1,3 @@
+[He Suicides because Stress of the Pandemic Education: I Am so Sorry to Hear that (Indonesia Senior High School Learner of Gowa Region)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3733143#)Welcome to the https-ssrn.com-abstract-3733143 wiki!
+https://scholar.google.com/citations?hl=en&user=07ED06wAAAAJ&view_op=list_works&sortby=pubdate&gmla=AJsN-F6en7WQRp0DYppQEnF6FoemDeGA2EREYnKvx3AD-nVwrFwllWerraYhljdBDFm9HXLGxPCNX_Hy4O7NvalXOWHuKTEnPg4RgO4_TGi5Bni5mYN5tP8&sciund=7256679432188741723
+https://www.researchgate.net/publication/346062674_He_Suicides_because_Stress_of_the_Pandemic_Education_I_am_So_Sorry_to_Hear_That_Indonesia_Senior_High_School_Learner_of_Gowa_Region
